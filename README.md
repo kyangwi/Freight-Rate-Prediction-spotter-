@@ -1,5 +1,7 @@
 # Freight Rate Prediction Challenge
 
+Candidate: **BWENGE KYANGWI JOSUE**
+
 Regression models for freight-rate prediction. The modeling notebook compares ElasticNet, CatBoost, LightGBM, and HistGradientBoosting with five shuffled cross-validation folds, then generates the required prediction files.
 
 ## Project files
